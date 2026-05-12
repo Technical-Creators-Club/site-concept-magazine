@@ -1,0 +1,66 @@
+---
+layout: default
+title: Home
+---
+<section class="featured">
+  <div class="container">
+    <div class="featured-inner">
+      <div>
+        <div class="featured-label">✦ Editor's Pick</div>
+        <h1 class="featured-title">The Developer Tools That Actually Changed How We Work in 2025</h1>
+        <p class="featured-excerpt">From AI pair-programmers to zero-config bundlers — our community picks the tools that made the biggest real-world difference this year.</p>
+        <a href="#" class="read-more">Read the full story →</a>
+        <div style="margin-top:1rem;font-size:0.8rem;color:#6b7280;font-family:-apple-system,sans-serif;">By Valeras Narbutas · 8 min read · Tools</div>
+      </div>
+      <div class="featured-image">🛠️</div>
+    </div>
+  </div>
+</section>
+
+<section class="articles">
+  <div class="container">
+    <div class="articles-header">
+      <h2>Latest Articles</h2>
+      <a href="#" style="color:#dc2626;font-family:-apple-system,sans-serif;font-size:0.8rem;font-weight:700;">View all →</a>
+    </div>
+    <div class="article-grid">
+      <div class="article-card">
+        <div class="article-category">Tutorial</div>
+        <h3><a href="#">Getting Started with Playwright E2E Testing</a></h3>
+        <p>A practical guide to writing real browser tests that actually catch bugs in your UI.</p>
+        <div class="article-meta">Sara K. · May 2025 · 6 min read</div>
+      </div>
+      <div class="article-card">
+        <div class="article-category">Open Source</div>
+        <h3><a href="#">How to Write a PR That Gets Merged (And Reviewed Fast)</a></h3>
+        <p>The difference between a PR that gets merged in 2 hours and one that sits for 2 weeks.</p>
+        <div class="article-meta">Alex M. · Apr 2025 · 4 min read</div>
+      </div>
+      <div class="article-card">
+        <div class="article-category">Career</div>
+        <h3><a href="#">Junior to Senior: What Actually Changes</a></h3>
+        <p>It's not about knowing more languages. Senior developers think about problems differently.</p>
+        <div class="article-meta">Valeras N. · Apr 2025 · 7 min read</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="articles" style="margin-top:0;padding-top:0;">
+  <div class="container">
+    <div class="articles-header">
+      <h2>From the Community</h2>
+      <a href="#" style="color:#dc2626;font-family:-apple-system,sans-serif;font-size:0.8rem;font-weight:700;">View all →</a>
+    </div>
+    <div class="article-grid">
+      {% for post in site.posts limit:3 %}
+      <div class="article-card">
+        <div class="article-category">{{ post.categories | first | default: "Article" }}</div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.excerpt | strip_html | truncate: 100 }}</p>
+        <div class="article-meta" style="font-family:-apple-system,sans-serif;">{{ post.date | date: "%b %Y" }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

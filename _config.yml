@@ -1,0 +1,8 @@
+title: Technical Creators Club — Magazine
+description: Articles, tutorials and ideas from the Technical Creators community
+baseurl: "/site-concept-magazine"
+url: "https://technical-creators-club.github.io"
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
